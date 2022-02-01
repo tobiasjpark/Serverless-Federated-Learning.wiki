@@ -1,8 +1,8 @@
 1. Download all the files from this repo into a folder.
 2. Create S3 buckets with the following names:
-  - client-assignments
-  - client-weights
-  - global-server-model
+    - client-assignments
+    - client-weights
+    - global-server-model
 3. Deploy the Lambda functions
     - Initiator
       - Go into the initiator folder and package all of its contents into a ZIP file
