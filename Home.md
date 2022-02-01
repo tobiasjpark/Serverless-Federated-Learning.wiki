@@ -2,7 +2,7 @@ This project provides a framework for using federated learning to train machine 
 
 # How It Works
 
-The application is split into four main components: the global model, the initiator, the group of clients, and the averager.
+The application uses S3 for storage and DynamoDB to keep track of a database of clients and for mutex locks. The rest of the project has four main components: the global model, the initiator, the group of clients, and the averager.
 
 ## Global Model
 This is simply a PyTorch machine learning model which is stored in S3. It represents the most up-to-date model. The global model will be updated in each round of federated learning.
